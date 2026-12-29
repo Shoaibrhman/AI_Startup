@@ -6,3 +6,7 @@ pypdf
 sentence-transformers
 pandas
 matplotlib
+
+openpyxl
+
+openpyxl
